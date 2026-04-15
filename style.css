@@ -1,0 +1,30 @@
+/* Change background color */
+body {
+  background-color: #e8eaee;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Style header */
+h1 {
+   color: #6c986f; /* muted green */
+  font-family: Arial, Helvetica, sans-serif;
+}
+h2 {
+  color: #8baf89; /* soft green */
+}
+
+
+/* Style paragraphs */
+p {
+  color: #333333;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+/* Add spacing */
+section {
+   background-color: #dadcd6; /* light gray */
+  margin-bottom: 20px;
+  padding: 10px;
+}
