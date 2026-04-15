@@ -28,3 +28,14 @@ section {
   margin-bottom: 20px;
   padding: 10px;
 }
+
+
+/* The new div rule */
+div {
+  width: 300px;
+  height: 100px;
+  background-color: #aec6a5; 
+  border: 2px solid #6c986f;
+  padding: 15px;
+  margin: 20px 0;
+}
